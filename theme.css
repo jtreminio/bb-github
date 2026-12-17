@@ -1,0 +1,85 @@
+/* Codex GitHub. Chrome anchors from Codex, secondary surfaces adapted for bb. */
+:root, .light {
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --canvas: #ffffff;
+  --ink: #1f2328;
+  --primary: #0969da;
+  --primary-foreground: #ffffff;
+  --timeline-accent: #0969da;
+  --file-accent: #0969da;
+  --sidebar: #f6f8fa;
+  --sidebar-accent: #eaeef2;
+  --sidebar-border: #d0d7de;
+  --border: #d0d7de;
+  --border-hairline: #d8dee4;
+  --border-seam: #d8dee4;
+  --input: #afb8c1;
+  --secondary: #f6f8fa;
+  --accent: #eaeef2;
+  --muted: #eaeef2;
+  --muted-foreground: #48515c;
+  --readback-foreground: #57606a;
+  --subtle-foreground: #59636e;
+  --surface-recessed: #afb8c133;
+  --surface-recessed-solid: #eff1f3;
+  --state-hover: #1f23280d;
+  --state-active: #1f23281a;
+  --success: #1a7f37;
+  --success-foreground: #116329;
+  --diff-added: #1a7f37;
+  --destructive: #cf222e;
+  --destructive-text: #b62324;
+  --diff-removed: #cf222e;
+  --warning: #bf8700;
+  --warning-text: #7d4e00;
+  --pr-merged: #8250df;
+}
+
+.dark {
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;
+  --canvas: #0d1117;
+  --ink: #e6edf3;
+  --primary: #1f6feb;
+  --primary-foreground: #ffffff;
+  --timeline-accent: #58a6ff;
+  --file-accent: #58a6ff;
+  --sidebar: #010409;
+  --sidebar-accent: #161b22;
+  --sidebar-border: #30363d;
+  --border: #30363d;
+  --border-hairline: #30363d;
+  --border-seam: #21262d;
+  --input: #484f58;
+  --popover: #161b22;
+  --secondary: #161b22;
+  --accent: #21262d;
+  --muted: #21262d;
+  --muted-foreground: #b1bac4;
+  --readback-foreground: #a2acb7;
+  --subtle-foreground: #9198a1;
+  --surface-recessed: #6e768126;
+  --surface-recessed-solid: #1b2027;
+  --state-hover: #b1bac419;
+  --state-active: #b1bac42b;
+  --success: #3fb950;
+  --success-foreground: #56d364;
+  --diff-added: #3fb950;
+  --destructive: #da3633;
+  --destructive-text: #ff7b72;
+  --diff-removed: #f85149;
+  --warning: #d29922;
+  --warning-text: #e3b341;
+  --pr-merged: #bc8cff;
+}
+
+/* bb computes source navigation using 18px rows. Keep its geometry intact. */
+div.flex.flex-col[style*="--diffs-font-size"] {
+  --diffs-font-size: 16px !important;
+}
+div.w-full.max-w-full[style*="--diffs-font-size"] {
+  --diffs-font-size: 15px !important;
+}
